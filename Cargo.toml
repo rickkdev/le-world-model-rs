@@ -1,0 +1,13 @@
+[package]
+name = "le-world-model"
+version = "0.1.0"
+edition = "2021"
+description = "LeWorldModel (JEPA) building blocks in pure Rust, numerically matching PyTorch to <1e-4"
+license = "MIT"
+repository = "https://github.com/rickkdev/le-world-model-rs"
+keywords = ["jepa", "world-model", "lewm", "rust", "deep-learning"]
+categories = ["science", "algorithms"]
+
+[dependencies]
+
+[dev-dependencies]
